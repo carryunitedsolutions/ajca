@@ -52,6 +52,7 @@ export function HomePage() {
             <h2 className="text-4xl font-bold leading-tight md:text-5xl">AJCA GROUP</h2>
             <p className="mt-7 text-left text-lg leading-8 sm:text-justify">AJCA GROUP is a manpower and staffing company based in Rishra, Hooghly, West Bengal. Led by founder Ajit Kumar Jha, the company brings 13 years of experience to supporting businesses across India.</p>
             <p className="mt-5 text-left text-lg leading-8 sm:text-justify">We help businesses find the workforce they need through manpower supply, recruitment and staffing support. Our approach focuses on understanding each client’s requirements and building lasting working relationships.</p>
+            <NavLink to="/about-us" className="mt-6 inline-flex font-bold text-[var(--ssar-teal)] underline underline-offset-4 hover:text-[var(--ssar-orange)]">About AJCA GROUP</NavLink>
           </div>
           <img src="/assets/interview.webp" alt="Professional interview" className="min-h-[430px] w-full rounded-sm object-cover shadow-xl" />
         </div>
